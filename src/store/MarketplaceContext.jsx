@@ -41,6 +41,7 @@ const EMPTY_SELLER_DRAFT = {
 
 export function MarketplaceProvider({ children }) {
   const [splashDone, setSplashDone] = useState(false);
+  const [welcomeAuthDone, setWelcomeAuthDone] = useState(false);
   const [theme, setTheme] = useState(() => loadState('faa_theme', 'light'));
   const [activeTab, setActiveTab] = useState('home');
   const [stacks, setStacks] = useState(INITIAL_STACKS);
@@ -462,6 +463,8 @@ export function MarketplaceProvider({ children }) {
   const value = {
     splashDone,
     setSplashDone,
+    welcomeAuthDone,
+    setWelcomeAuthDone,
     theme,
     toggleTheme: () => setTheme((prev) => (prev === 'light' ? 'dark' : 'light')),
     activeTab,

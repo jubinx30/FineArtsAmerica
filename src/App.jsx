@@ -1,10 +1,10 @@
 import { MobileDeviceWrapper } from './components/MobileDeviceWrapper';
-import { StatusBar } from './components/StatusBar';
 import { TabBar } from './components/TabBar';
 import { AuthGateModal } from './components/AuthGateModal';
 import { MarketplaceProvider, useMarketplace } from './store/MarketplaceContext';
 
 import { SplashScreen } from './screens/SplashScreen';
+import { WelcomeAuthScreen } from './screens/WelcomeAuthScreen';
 import { HomeFeedScreen } from './screens/home/HomeFeedScreen';
 import { CategoriesScreen } from './screens/browse/CategoriesScreen';
 import { ArtworkGridScreen } from './screens/browse/ArtworkGridScreen';
@@ -71,14 +71,15 @@ const SCREEN_REGISTRY = {
 };
 
 function AppShell() {
-  const { splashDone, theme, currentRoute } = useMarketplace();
+  const { splashDone, welcomeAuthDone, theme, currentRoute } = useMarketplace();
   const ActiveScreen = SCREEN_REGISTRY[currentRoute.screen] || HomeFeedScreen;
 
   return (
     <MobileDeviceWrapper theme={theme}>
-      <StatusBar />
       {!splashDone ? (
         <SplashScreen />
+      ) : !welcomeAuthDone ? (
+        <WelcomeAuthScreen />
       ) : (
         <>
           <ActiveScreen params={currentRoute.params} />
