@@ -1,4 +1,4 @@
-import { useRef, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { ArrowRight, Moon, Search, Sparkles, Sun } from 'lucide-react';
 import { ArtworkCard } from '../../components/ArtworkCard';
 import { useMarketplace } from '../../store/MarketplaceContext';
@@ -16,12 +16,29 @@ export function HomeFeedScreen() {
   } = useMarketplace();
 
   const [activeSlide, setActiveSlide] = useState(0);
+  const [isPaused, setIsPaused] = useState(false);
   const carouselRef = useRef(null);
 
   const featuredWorks = publishedArtworks.filter((a) => a.featured);
   const heroSlides = featuredWorks.length > 0 ? featuredWorks : publishedArtworks.slice(0, 4);
   const trendingWorks = publishedArtworks.filter((a) => a.trending || a.isSellerManaged);
   const collectionNames = [...new Set(publishedArtworks.map((a) => a.collection).filter(Boolean))];
+
+  useEffect(() => {
+    if (heroSlides.length <= 1 || isPaused) return undefined;
+    const timer = setInterval(() => {
+      setActiveSlide((prev) => {
+        const next = (prev + 1) % heroSlides.length;
+        const el = carouselRef.current;
+        if (el) {
+          const cardStep = el.clientWidth * 0.88 + 12;
+          el.scrollTo({ left: next * cardStep, behavior: 'smooth' });
+        }
+        return next;
+      });
+    }, 4000);
+    return () => clearInterval(timer);
+  }, [heroSlides.length, isPaused]);
 
   const handleCarouselScroll = () => {
     const el = carouselRef.current;
@@ -115,6 +132,10 @@ export function HomeFeedScreen() {
             <div
               ref={carouselRef}
               onScroll={handleCarouselScroll}
+              onMouseEnter={() => setIsPaused(true)}
+              onMouseLeave={() => setIsPaused(false)}
+              onTouchStart={() => setIsPaused(true)}
+              onTouchEnd={() => setIsPaused(false)}
               className="pill-row"
               style={{
                 gap: '12px',
@@ -241,7 +262,14 @@ export function HomeFeedScreen() {
                   <img
                     src={sample?.image || '/artworks/golden-tide.jpg'}
                     alt={col}
-                    style={{ width: '100%', height: '94px', objectFit: 'cover', display: 'block' }}
+                    style={{
+                      width: '100%',
+                      height: '104px',
+                      objectFit: 'contain',
+                      background: 'var(--bg-secondary)',
+                      padding: '6px',
+                      display: 'block',
+                    }}
                   />
                   <div style={{ padding: '8px 10px' }}>
                     <div style={{ fontSize: '12.5px', fontWeight: 600 }}>{col}</div>
