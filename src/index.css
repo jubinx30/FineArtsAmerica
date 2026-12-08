@@ -260,14 +260,29 @@ select {
 }
 
 @media (max-width: 520px) {
+  html,
+  body,
+  #root {
+    height: 100%;
+    height: 100dvh;
+    overflow: hidden;
+    overscroll-behavior: none;
+  }
+
   .app-stage {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    min-height: 0;
     padding: 0;
+    overflow: hidden;
   }
 
   .device-bezel {
-    width: 100vw;
-    height: 100vh;
-    max-height: 100vh;
+    width: 100%;
+    height: 100%;
+    max-height: 100%;
     border-radius: 0;
     padding: 0;
     background: none;
@@ -278,12 +293,14 @@ select {
   .device-btn-left-mid,
   .device-btn-left-bot,
   .device-btn-right,
-  .dynamic-island {
+  .dynamic-island,
+  .home-indicator {
     display: none;
   }
 
   .phone-shell {
     border-radius: 0;
+    min-height: 0;
   }
 
   .status-bar {
@@ -300,6 +317,7 @@ select {
   min-height: 0;
   overflow-y: auto;
   overflow-x: hidden;
+  overscroll-behavior-y: contain;
   -webkit-overflow-scrolling: touch;
   scrollbar-width: none;
   display: flex;
@@ -336,7 +354,13 @@ select {
 
 @media (max-width: 520px) {
   .screen-header {
-    padding-top: 36px;
+    padding-top: calc(14px + env(safe-area-inset-top, 0px));
+  }
+
+  .tab-bar {
+    height: auto;
+    min-height: 64px;
+    padding: 8px 8px calc(10px + env(safe-area-inset-bottom, 0px));
   }
 }
 
@@ -648,6 +672,7 @@ select {
 }
 
 .screen-enter {
+  min-height: 0;
   animation: screenEnter 0.2s var(--ease-out);
 }
 
