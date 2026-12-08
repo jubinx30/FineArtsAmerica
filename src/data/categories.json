@@ -1,0 +1,184 @@
+[
+  {
+    "id": "cat-wall-art",
+    "name": "Wall Art",
+    "subtitle": "Prints, media, rooms & styles",
+    "cover": "/artworks/horse-hero.jpg",
+    "groups": [
+      {
+        "title": "Wall Art",
+        "items": ["Framed Prints", "Canvas Prints", "Metal Prints", "Acrylic Prints", "Wood Prints", "Art Prints", "Posters", "Tapestries", "Originals"]
+      },
+      {
+        "title": "Art Media",
+        "items": ["Paintings", "Photographs", "Illustrations / Drawings", "Digital Art", "Mixed Media"]
+      },
+      {
+        "title": "Rooms",
+        "items": ["Living Room", "Kitchen", "Master Bedroom", "Home Theater", "Boy's Bedroom", "Girl's Bedroom", "Nursery / Baby's Room"]
+      },
+      {
+        "title": "House Styles",
+        "items": ["Beach House", "Contemporary", "Modern", "Rustic Cabin", "Southwest", "Bachelor Pad", "City Condo / Apartment"]
+      },
+      {
+        "title": "Subjects",
+        "items": ["Abstracts", "Animals", "Celebrities", "Cities", "Flowers", "Landscapes", "Music", "Sunsets"]
+      }
+    ],
+    "subcategories": ["Framed Prints", "Canvas Prints", "Metal Prints", "Acrylic Prints", "Wood Prints", "Art Prints", "Posters", "Tapestries", "Originals"]
+  },
+  {
+    "id": "cat-home",
+    "name": "Home",
+    "subtitle": "Decor, bath, kitchen & bags",
+    "cover": "/artworks/celadon-vessel.jpg",
+    "groups": [
+      {
+        "title": "Home Decor",
+        "items": ["Throw Pillows", "Fleece Blankets", "Duvet Covers", "Shower Curtains", "Holiday Ornaments"]
+      },
+      {
+        "title": "Bath",
+        "items": ["Hand Towels", "Bath Towels", "Bath Sheets", "Shower Curtains"]
+      },
+      {
+        "title": "Kitchen",
+        "items": ["Coffee Mugs", "Hand Towels"]
+      },
+      {
+        "title": "Bags & Pouches",
+        "items": ["Tote Bags", "Weekender Tote Bags", "Zip Pouches"]
+      }
+    ],
+    "subcategories": ["Throw Pillows", "Fleece Blankets", "Duvet Covers", "Shower Curtains", "Holiday Ornaments", "Hand Towels", "Bath Towels", "Bath Sheets", "Coffee Mugs", "Tote Bags", "Weekender Tote Bags", "Zip Pouches"]
+  },
+  {
+    "id": "cat-lifestyle",
+    "name": "Lifestyle",
+    "subtitle": "Bags, athletics, beach & mugs",
+    "cover": "/artworks/golden-tide.jpg",
+    "groups": [
+      {
+        "title": "Bags & Pouches",
+        "items": ["Tote Bags", "Weekender Tote Bags", "Carry-All Pouches"]
+      },
+      {
+        "title": "Athletics",
+        "items": ["Jigsaw Puzzles", "Yoga Mats", "Towels", "Men's T-Shirts", "Women's T-Shirts"]
+      },
+      {
+        "title": "Beach",
+        "items": ["Beach Towels", "Beach Sheets", "Round Beach Towels"]
+      },
+      {
+        "title": "Mugs",
+        "items": ["Coffee Mugs"]
+      }
+    ],
+    "subcategories": ["Tote Bags", "Weekender Tote Bags", "Carry-All Pouches", "Jigsaw Puzzles", "Yoga Mats", "Towels", "Men's T-Shirts", "Women's T-Shirts", "Beach Towels", "Beach Sheets", "Round Beach Towels", "Coffee Mugs"]
+  },
+  {
+    "id": "cat-beach",
+    "name": "Beach",
+    "subtitle": "Beach towels & coastal totes",
+    "cover": "/artworks/golden-tide.jpg",
+    "groups": [
+      {
+        "title": "Beach Towels",
+        "items": ["Beach Towels", "Beach Sheets", "Round Beach Towels"]
+      },
+      {
+        "title": "Tote Bags",
+        "items": ["Weekender Tote Bags", "Tote Bags", "Carry-All Pouches"]
+      }
+    ],
+    "subcategories": ["Beach Towels", "Beach Sheets", "Round Beach Towels", "Weekender Tote Bags", "Tote Bags", "Carry-All Pouches"]
+  },
+  {
+    "id": "cat-tech",
+    "name": "Tech",
+    "subtitle": "Protective phone cases",
+    "cover": "/artworks/amber-monolith.jpg",
+    "groups": [
+      {
+        "title": "Phone Cases",
+        "items": ["iPhone Cases", "Galaxy Cases"]
+      }
+    ],
+    "subcategories": ["iPhone Cases", "Galaxy Cases"]
+  },
+  {
+    "id": "cat-stationery",
+    "name": "Stationery",
+    "subtitle": "Cards, notebooks & stickers",
+    "cover": "/artworks/vesper-hills.jpg",
+    "groups": [
+      {
+        "title": "Paper & Stickers",
+        "items": ["Greeting Cards", "Spiral Notebooks", "Stickers"]
+      }
+    ],
+    "subcategories": ["Greeting Cards", "Spiral Notebooks", "Stickers"]
+  },
+  {
+    "id": "cat-apparel",
+    "name": "Apparel",
+    "subtitle": "Men's, women's & kid's wear",
+    "cover": "/artworks/amber-monolith.jpg",
+    "groups": [
+      {
+        "title": "Men's Apparel",
+        "items": ["Men's T-Shirts", "V-Neck T-Shirts", "Long Sleeve T-Shirts", "Sweatshirts / Hoodies", "Face Masks"]
+      },
+      {
+        "title": "Women's Apparel",
+        "items": ["Women's T-Shirts", "Women's V-Neck T-Shirts", "Women's Tank Tops", "Tote Bags", "Face Masks"]
+      },
+      {
+        "title": "Kid's Apparel",
+        "items": ["Kid's T-Shirts", "Toddler T-Shirts", "Baby One-Pieces"]
+      }
+    ],
+    "subcategories": ["Men's T-Shirts", "V-Neck T-Shirts", "Long Sleeve T-Shirts", "Sweatshirts / Hoodies", "Women's T-Shirts", "Women's V-Neck T-Shirts", "Women's Tank Tops", "Kid's T-Shirts", "Toddler T-Shirts", "Baby One-Pieces", "Face Masks", "Tote Bags"]
+  },
+  {
+    "id": "cat-collections",
+    "name": "Collections",
+    "subtitle": "Curated themes & spotlights",
+    "cover": "/artworks/forgotten-bridge.jpg",
+    "groups": [
+      {
+        "title": "Browse Collections",
+        "items": ["All Collections", "Shop by Room", "Shop by House Style", "Shop by Personal Interests", "Shop for Holidays", "Shop by Subject", "Featured Artists", "Featured Brands"]
+      }
+    ],
+    "subcategories": ["All Collections", "Shop by Room", "Shop by House Style", "Shop by Personal Interests", "Shop for Holidays", "Shop by Subject", "Featured Artists", "Featured Brands"]
+  },
+  {
+    "id": "cat-subjects",
+    "name": "Subjects",
+    "subtitle": "Explore 14 popular subjects",
+    "cover": "/artworks/vesper-hills.jpg",
+    "groups": [
+      {
+        "title": "Popular Subjects",
+        "items": ["Abstracts", "Animals", "Celebrities", "Cities", "Fantasy", "Flowers", "Impressionism", "Landscapes", "Music", "Patterns", "Science Fiction", "Skylines", "Sunsets", "Wine"]
+      }
+    ],
+    "subcategories": ["Abstracts", "Animals", "Celebrities", "Cities", "Fantasy", "Flowers", "Impressionism", "Landscapes", "Music", "Patterns", "Science Fiction", "Skylines", "Sunsets", "Wine"]
+  },
+  {
+    "id": "cat-artists",
+    "name": "Artists",
+    "subtitle": "This month's featured creators",
+    "cover": "/artworks/horse-hero.jpg",
+    "groups": [
+      {
+        "title": "This Month's Featured Artists",
+        "items": ["Scott Listfield", "Linda Woods", "Iris Scott", "Brian Buckley", "Tithi Luadthong", "Guido Borelli", "Soosh", "Amy Hamilton", "Ruben Ireland", "Will Bullas", "Elisabeth Fredriksson"]
+      }
+    ],
+    "subcategories": ["Scott Listfield", "Linda Woods", "Iris Scott", "Brian Buckley", "Tithi Luadthong", "Guido Borelli", "Soosh", "Amy Hamilton", "Ruben Ireland", "Will Bullas", "Elisabeth Fredriksson"]
+  }
+]

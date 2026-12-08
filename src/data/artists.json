@@ -1,0 +1,46 @@
+[
+  {
+    "id": "artist-1",
+    "name": "Elena Rostova",
+    "handle": "@elenarostova",
+    "location": "Vienna, Austria",
+    "specialty": "Oil & Charcoal Studies",
+    "avatar": "/artworks/horse-hero.jpg",
+    "followers": "14.2k",
+    "artworksCount": 42,
+    "bio": "Fine artist working in charcoal, oil, and archival pigments, focusing on expressive animal studies and chiaroscuro portraiture."
+  },
+  {
+    "id": "artist-2",
+    "name": "Julian Vance",
+    "handle": "@julianvance",
+    "location": "Hudson Valley, NY",
+    "specialty": "Atmospheric Landscapes",
+    "avatar": "/artworks/forgotten-bridge.jpg",
+    "followers": "9.8k",
+    "artworksCount": 67,
+    "bio": "Plein-air painter capturing quiet rural crossings, twilight hills, and timeless pastoral architecture."
+  },
+  {
+    "id": "artist-3",
+    "name": "Sora Takahashi",
+    "handle": "@soratakahashi",
+    "location": "Kyoto, Japan",
+    "specialty": "Mixed Media & Still Life",
+    "avatar": "/artworks/celadon-vessel.jpg",
+    "followers": "21.4k",
+    "artworksCount": 58,
+    "bio": "Contemporary artist blending mineral pigments, gold leaf, and calm studio photography inspired by wabi-sabi craft."
+  },
+  {
+    "id": "artist-4",
+    "name": "Marcus Lindqvist",
+    "handle": "@marcuslindqvist",
+    "location": "Stockholm, Sweden",
+    "specialty": "Minimalist Digital & Light",
+    "avatar": "/artworks/amber-monolith.jpg",
+    "followers": "11.6k",
+    "artworksCount": 31,
+    "bio": "Architectural light designer creating geometric compositions tailored for high-gloss metal and acrylic editions."
+  }
+]

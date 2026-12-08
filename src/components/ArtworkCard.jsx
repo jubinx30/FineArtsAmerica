@@ -1,135 +1,121 @@
 import { Heart } from 'lucide-react';
-import { ArtImage } from './ArtImage';
+import { useMarketplace } from '../store/MarketplaceContext';
+import { formatCurrency } from '../utils/storage';
 
-export function ArtworkCard({
-  artwork,
-  isSaved,
-  onToggleSave,
-  onOpen,
-  aspectRatio = '4 / 4.2',
-  showTopHeart = true,
-  showBottomHeart = true,
-}) {
+export function ArtworkCard({ artwork, compact = false, onPress = null }) {
+  const { favorites, toggleFavorite, push } = useMarketplace();
+  const isFav = favorites.includes(artwork.id);
+
+  const handleOpen = () => {
+    if (onPress) {
+      onPress(artwork);
+      return;
+    }
+    push('ArtworkDetail', { artworkId: artwork.id });
+  };
+
   return (
-    <article
-      onClick={() => onOpen(artwork.id)}
+    <div
       style={{
-        background: 'rgba(255, 250, 243, 0.7)',
-        borderRadius: '18px',
-        padding: '7px',
-        border: '1px solid rgba(255, 255, 255, 0.75)',
-        boxShadow: '0 6px 18px rgba(43, 35, 29, 0.06)',
-        cursor: 'pointer',
-        transition: 'transform 0.16s ease',
+        display: 'flex',
+        flexDirection: 'column',
+        gap: '8px',
+        background: 'var(--bg-card)',
+        borderRadius: '14px',
+        padding: compact ? '8px' : '10px',
+        border: '1px solid var(--border-subtle)',
+        boxShadow: 'var(--shadow-card)',
       }}
     >
       <div
-        style={{
-          position: 'relative',
-          width: '100%',
-          aspectRatio,
-          borderRadius: '13px',
-          overflow: 'hidden',
-          background: '#e4dacb',
-        }}
+        onClick={handleOpen}
+        role="button"
+        tabIndex={0}
+        onKeyDown={(e) => e.key === 'Enter' && handleOpen()}
+        style={{ position: 'relative', cursor: 'pointer' }}
       >
-        <ArtImage
-          src={artwork.image}
-          fallbackKey={artwork.fallbackKey}
-          alt={artwork.title}
+        <div
+          className={`artwork-frame ${artwork.frameStyle || 'unframed'}`}
           style={{
             width: '100%',
-            height: '100%',
-            objectFit: 'cover',
-            display: 'block',
+            aspectRatio: compact ? '4 / 4.2' : '4 / 3.4',
+            borderRadius: '6px',
           }}
-        />
-        {showTopHeart && (
-          <button
-            type="button"
-            aria-label={isSaved ? `Remove ${artwork.title} from saved` : `Save ${artwork.title}`}
-            onClick={(e) => {
-              e.stopPropagation();
-              onToggleSave(artwork.id);
-            }}
-            style={{
-              position: 'absolute',
-              top: '8px',
-              right: '8px',
-              width: '26px',
-              height: '26px',
-              borderRadius: '999px',
-              border: 'none',
-              background: 'rgba(255, 250, 243, 0.85)',
-              backdropFilter: 'blur(8px)',
-              display: 'inline-flex',
-              alignItems: 'center',
-              justifyContent: 'center',
-              color: isSaved ? '#9c3d32' : '#3d3229',
-              cursor: 'pointer',
-              padding: 0,
-            }}
-          >
-            <Heart size={13} fill={isSaved ? 'currentColor' : 'none'} strokeWidth={2} />
-          </button>
-        )}
+        >
+          <img src={artwork.image} alt={artwork.title} />
+        </div>
+        <button
+          className="icon-btn"
+          aria-label={isFav ? 'Remove from favorites' : 'Save to favorites'}
+          onClick={(e) => {
+            e.stopPropagation();
+            toggleFavorite(artwork.id);
+          }}
+          style={{
+            position: 'absolute',
+            top: '8px',
+            right: '8px',
+            width: '32px',
+            height: '32px',
+            background: 'var(--bg-glass)',
+            backdropFilter: 'blur(8px)',
+          }}
+        >
+          <Heart
+            size={15}
+            fill={isFav ? 'var(--accent)' : 'none'}
+            color={isFav ? 'var(--accent)' : 'var(--text-primary)'}
+          />
+        </button>
       </div>
 
       <div
-        style={{
-          padding: '8px 4px 4px',
-          display: 'flex',
-          alignItems: 'flex-end',
-          justifyContent: 'space-between',
-          gap: '6px',
-        }}
+        onClick={handleOpen}
+        role="button"
+        tabIndex={0}
+        onKeyDown={(e) => e.key === 'Enter' && handleOpen()}
+        style={{ cursor: 'pointer', padding: '0 2px' }}
       >
-        <div style={{ minWidth: 0 }}>
-          <div
-            style={{
-              fontSize: '12.5px',
-              fontWeight: 600,
-              color: 'var(--ink-primary)',
-              whiteSpace: 'nowrap',
-              overflow: 'hidden',
-              textOverflow: 'ellipsis',
-            }}
-          >
-            {artwork.title}
-          </div>
-          <div
-            style={{
-              fontSize: '12px',
-              fontWeight: 600,
-              color: 'var(--ink-secondary)',
-              marginTop: '2px',
-            }}
-          >
-            ${artwork.price.toFixed(2)}
-          </div>
+        <div
+          className="serif-title"
+          style={{
+            fontSize: compact ? '16px' : '18px',
+            whiteSpace: 'nowrap',
+            overflow: 'hidden',
+            textOverflow: 'ellipsis',
+          }}
+        >
+          {artwork.title}
         </div>
-
-        {showBottomHeart && (
-          <button
-            type="button"
-            aria-label={isSaved ? `Unsave ${artwork.title}` : `Save ${artwork.title}`}
-            onClick={(e) => {
-              e.stopPropagation();
-              onToggleSave(artwork.id);
-            }}
-            style={{
-              border: 'none',
-              background: 'transparent',
-              padding: '2px',
-              color: isSaved ? '#9c3d32' : 'var(--ink-secondary)',
-              cursor: 'pointer',
-              flexShrink: 0,
-            }}
-          >
-            <Heart size={14} fill={isSaved ? 'currentColor' : 'none'} strokeWidth={1.85} />
-          </button>
-        )}
+        <div
+          style={{
+            fontSize: '12px',
+            color: 'var(--text-muted)',
+            marginTop: '2px',
+            whiteSpace: 'nowrap',
+            overflow: 'hidden',
+            textOverflow: 'ellipsis',
+          }}
+        >
+          {artwork.artistName}
+        </div>
+        <div
+          style={{
+            display: 'flex',
+            alignItems: 'center',
+            justifyContent: 'space-between',
+            marginTop: '6px',
+            fontSize: '12.5px',
+          }}
+        >
+          <span style={{ fontWeight: 600, color: 'var(--text-primary)' }}>
+            From {formatCurrency(artwork.basePrice)}
+          </span>
+          <span style={{ fontSize: '11px', color: 'var(--text-muted)' }}>
+            {artwork.subcategory || artwork.medium}
+          </span>
+        </div>
       </div>
-    </article>
+    </div>
   );
 }

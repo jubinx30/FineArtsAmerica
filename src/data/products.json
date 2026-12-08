@@ -1,0 +1,273 @@
+[
+  {
+    "id": "framed-print",
+    "name": "Framed Print",
+    "group": "Wall Art",
+    "basePrice": 165,
+    "description": "Archival pigment print with museum-grade mat and solid hardwood frame.",
+    "customizable": true,
+    "sizes": [
+      { "id": "12x16", "label": "12\" × 16\"", "priceDelta": 0 },
+      { "id": "18x24", "label": "18\" × 24\"", "priceDelta": 45 },
+      { "id": "24x36", "label": "24\" × 36\"", "priceDelta": 95 },
+      { "id": "30x40", "label": "30\" × 40\"", "priceDelta": 145 }
+    ],
+    "frames": [
+      { "id": "obsidian", "label": "Matte Black", "priceDelta": 0, "swatch": "#1b1a18" },
+      { "id": "walnut", "label": "American Walnut", "priceDelta": 20, "swatch": "#5a3a22" },
+      { "id": "gold", "label": "Brushed Gold", "priceDelta": 30, "swatch": "#b88b3d" },
+      { "id": "unframed", "label": "Gallery Float (No Frame)", "priceDelta": -25, "swatch": "#e8e4dc" }
+    ],
+    "mats": [
+      { "id": "none", "label": "No Mat", "priceDelta": 0 },
+      { "id": "crisp-white", "label": "Crisp White (2\")", "priceDelta": 18 },
+      { "id": "warm-ivory", "label": "Warm Ivory (2.5\")", "priceDelta": 22 },
+      { "id": "charcoal", "label": "Museum Charcoal (2\")", "priceDelta": 24 }
+    ]
+  },
+  {
+    "id": "canvas-print",
+    "name": "Canvas Print",
+    "group": "Wall Art",
+    "basePrice": 150,
+    "description": "Gallery-wrapped archival cotton canvas stretched over kiln-dried pine.",
+    "customizable": true,
+    "sizes": [
+      { "id": "16x20", "label": "16\" × 20\"", "priceDelta": 0 },
+      { "id": "24x30", "label": "24\" × 30\"", "priceDelta": 55 },
+      { "id": "32x40", "label": "32\" × 40\"", "priceDelta": 115 }
+    ],
+    "frames": [
+      { "id": "unframed", "label": "Gallery Wrap", "priceDelta": 0, "swatch": "#e8e4dc" },
+      { "id": "obsidian", "label": "Black Floater", "priceDelta": 45, "swatch": "#1b1a18" },
+      { "id": "walnut", "label": "Walnut Floater", "priceDelta": 50, "swatch": "#5a3a22" }
+    ],
+    "mats": [
+      { "id": "none", "label": "Standard Edge", "priceDelta": 0 }
+    ]
+  },
+  {
+    "id": "metal-print",
+    "name": "Metal Print",
+    "group": "Wall Art",
+    "basePrice": 205,
+    "description": "Infused directly onto 1/16\" brushed aluminum for luminous depth.",
+    "customizable": true,
+    "sizes": [
+      { "id": "16x20", "label": "16\" × 20\"", "priceDelta": 0 },
+      { "id": "24x36", "label": "24\" × 36\"", "priceDelta": 75 },
+      { "id": "30x40", "label": "30\" × 40\"", "priceDelta": 130 }
+    ],
+    "frames": [
+      { "id": "unframed", "label": "Hidden Float Mount", "priceDelta": 0, "swatch": "#c4c7cc" },
+      { "id": "obsidian", "label": "Black Inset Frame", "priceDelta": 40, "swatch": "#1b1a18" }
+    ],
+    "mats": [
+      { "id": "none", "label": "High Gloss Finish", "priceDelta": 0 },
+      { "id": "satin", "label": "Satin Matte Finish", "priceDelta": 10 }
+    ]
+  },
+  {
+    "id": "acrylic-print",
+    "name": "Acrylic Print",
+    "group": "Wall Art",
+    "basePrice": 210,
+    "description": "Optical-grade 1/4\" acrylic glass with diamond-polished edges.",
+    "customizable": true,
+    "sizes": [
+      { "id": "16x20", "label": "16\" × 20\"", "priceDelta": 0 },
+      { "id": "24x36", "label": "24\" × 36\"", "priceDelta": 80 }
+    ],
+    "frames": [
+      { "id": "unframed", "label": "French Cleat Back", "priceDelta": 0, "swatch": "#dce3ea" }
+    ],
+    "mats": [
+      { "id": "none", "label": "Polished Edge", "priceDelta": 0 }
+    ]
+  },
+  {
+    "id": "art-print",
+    "name": "Art Print",
+    "group": "Wall Art",
+    "basePrice": 88,
+    "description": "Acid-free 310gsm Hahnemuhle cotton rag paper with 1\" archival border.",
+    "customizable": true,
+    "sizes": [
+      { "id": "11x14", "label": "11\" × 14\"", "priceDelta": 0 },
+      { "id": "18x24", "label": "18\" × 24\"", "priceDelta": 35 },
+      { "id": "24x36", "label": "24\" × 36\"", "priceDelta": 70 }
+    ],
+    "frames": [
+      { "id": "unframed", "label": "Unframed Sheet", "priceDelta": 0, "swatch": "#f5f2eb" }
+    ],
+    "mats": [
+      { "id": "none", "label": "1\" Paper Border", "priceDelta": 0 },
+      { "id": "crisp-white", "label": "Mounted White Mat", "priceDelta": 18 }
+    ]
+  },
+  {
+    "id": "throw-pillow",
+    "name": "Throw Pillow",
+    "group": "Home Decor",
+    "basePrice": 45,
+    "description": "Soft woven poplin with concealed zipper and plush insert.",
+    "customizable": true,
+    "sizes": [
+      { "id": "16x16", "label": "16\" × 16\"", "priceDelta": 0 },
+      { "id": "20x20", "label": "20\" × 20\"", "priceDelta": 12 }
+    ],
+    "frames": [
+      { "id": "unframed", "label": "Double-Sided Print", "priceDelta": 0, "swatch": "#e8e4dc" }
+    ],
+    "mats": [
+      { "id": "none", "label": "Down-Alt Insert", "priceDelta": 0 }
+    ]
+  },
+  {
+    "id": "fleece-blanket",
+    "name": "Fleece Blanket",
+    "group": "Home Decor",
+    "basePrice": 68,
+    "description": "Plush sherpa-backed art throw with crisp edge-to-edge reproduction.",
+    "customizable": true,
+    "sizes": [
+      { "id": "50x60", "label": "50\" × 60\"", "priceDelta": 0 },
+      { "id": "60x80", "label": "60\" × 80\"", "priceDelta": 20 }
+    ],
+    "frames": [
+      { "id": "unframed", "label": "Sherpa Back", "priceDelta": 0, "swatch": "#f5f2eb" }
+    ],
+    "mats": [
+      { "id": "none", "label": "Standard", "priceDelta": 0 }
+    ]
+  },
+  {
+    "id": "coffee-mug",
+    "name": "Coffee Mug",
+    "group": "Home Decor",
+    "basePrice": 24,
+    "description": "Dishwasher-safe ceramic mug with wraparound gallery print.",
+    "customizable": true,
+    "sizes": [
+      { "id": "11oz", "label": "11 oz", "priceDelta": 0 },
+      { "id": "15oz", "label": "15 oz", "priceDelta": 5 }
+    ],
+    "frames": [
+      { "id": "unframed", "label": "Gloss Ceramic", "priceDelta": 0, "swatch": "#ffffff" }
+    ],
+    "mats": [
+      { "id": "none", "label": "Standard", "priceDelta": 0 }
+    ]
+  },
+  {
+    "id": "tote-bag",
+    "name": "Tote Bag",
+    "group": "Lifestyle",
+    "basePrice": 36,
+    "description": "Heavyweight brushed poly-poplin tote with 1\" cotton shoulder straps.",
+    "customizable": true,
+    "sizes": [
+      { "id": "16x16", "label": "16\" × 16\"", "priceDelta": 0 },
+      { "id": "18x18", "label": "18\" × 18\" Weekender", "priceDelta": 14 }
+    ],
+    "frames": [
+      { "id": "unframed", "label": "Black Cotton Strap", "priceDelta": 0, "swatch": "#1b1a18" }
+    ],
+    "mats": [
+      { "id": "none", "label": "Standard", "priceDelta": 0 }
+    ]
+  },
+  {
+    "id": "beach-towel",
+    "name": "Beach Towel",
+    "group": "Lifestyle",
+    "basePrice": 54,
+    "description": "Plush microfiber velour top with absorbent 100% cotton terry back.",
+    "customizable": true,
+    "sizes": [
+      { "id": "32x64", "label": "32\" × 64\"", "priceDelta": 0 },
+      { "id": "37x74", "label": "37\" × 74\" Sheet", "priceDelta": 14 }
+    ],
+    "frames": [
+      { "id": "unframed", "label": "Velour Terry", "priceDelta": 0, "swatch": "#f5f2eb" }
+    ],
+    "mats": [
+      { "id": "none", "label": "Standard", "priceDelta": 0 }
+    ]
+  },
+  {
+    "id": "iphone-case",
+    "name": "iPhone Case",
+    "group": "Tech",
+    "basePrice": 36,
+    "description": "Impact-resistant polycarbonate shell with wraparound matte print.",
+    "customizable": true,
+    "sizes": [
+      { "id": "16-pro", "label": "iPhone 16 Pro", "priceDelta": 0 },
+      { "id": "16-pro-max", "label": "iPhone 16 Pro Max", "priceDelta": 0 },
+      { "id": "15-pro", "label": "iPhone 15 Pro", "priceDelta": 0 }
+    ],
+    "frames": [
+      { "id": "unframed", "label": "Tough Dual-Layer", "priceDelta": 0, "swatch": "#22201d" }
+    ],
+    "mats": [
+      { "id": "none", "label": "Matte Finish", "priceDelta": 0 }
+    ]
+  },
+  {
+    "id": "greeting-card",
+    "name": "Greeting Card",
+    "group": "Stationery",
+    "basePrice": 14,
+    "description": "Heavy 5\" × 7\" folded cotton card with matching kraft envelope.",
+    "customizable": true,
+    "sizes": [
+      { "id": "single", "label": "Single Card", "priceDelta": 0 },
+      { "id": "pack-10", "label": "Pack of 10", "priceDelta": 28 }
+    ],
+    "frames": [
+      { "id": "unframed", "label": "5\" × 7\" Folded", "priceDelta": 0, "swatch": "#ffffff" }
+    ],
+    "mats": [
+      { "id": "none", "label": "Blank Inside", "priceDelta": 0 }
+    ]
+  },
+  {
+    "id": "spiral-notebook",
+    "name": "Spiral Notebook",
+    "group": "Stationery",
+    "basePrice": 26,
+    "description": "6\" × 8\" wire-o bound journal with 120 ruled archival pages.",
+    "customizable": true,
+    "sizes": [
+      { "id": "6x8", "label": "6\" × 8\"", "priceDelta": 0 }
+    ],
+    "frames": [
+      { "id": "unframed", "label": "Thick Matte Cover", "priceDelta": 0, "swatch": "#2b2926" }
+    ],
+    "mats": [
+      { "id": "none", "label": "Ruled Pages", "priceDelta": 0 }
+    ]
+  },
+  {
+    "id": "tshirt",
+    "name": "Fine Art T-Shirt",
+    "group": "Apparel",
+    "basePrice": 34,
+    "description": "100% combed ring-spun cotton tee with museum-grade direct-to-garment ink.",
+    "customizable": true,
+    "sizes": [
+      { "id": "s", "label": "Small", "priceDelta": 0 },
+      { "id": "m", "label": "Medium", "priceDelta": 0 },
+      { "id": "l", "label": "Large", "priceDelta": 0 },
+      { "id": "xl", "label": "XL", "priceDelta": 2 }
+    ],
+    "frames": [
+      { "id": "unframed", "label": "Off-White", "priceDelta": 0, "swatch": "#f3f1ec" },
+      { "id": "obsidian", "label": "Gallery Black", "priceDelta": 0, "swatch": "#181715" }
+    ],
+    "mats": [
+      { "id": "none", "label": "Unisex Fit", "priceDelta": 0 }
+    ]
+  }
+]

@@ -1,0 +1,74 @@
+[
+  {
+    "id": "FAA-84920",
+    "date": "2025-04-12",
+    "status": "Delivered",
+    "trackingStep": 4,
+    "isGuest": false,
+    "shippingAddress": {
+      "fullName": "Clara Kensington",
+      "street": "412 Mercer St, Apt 4B",
+      "city": "New York",
+      "state": "NY",
+      "zip": "10013",
+      "country": "United States"
+    },
+    "items": [
+      {
+        "id": "item-hist-1",
+        "artworkId": "art-1",
+        "title": "Monochrome Stallion",
+        "artistName": "Elena Rostova",
+        "image": "/artworks/horse-hero.jpg",
+        "productId": "framed-print",
+        "productName": "Framed Print",
+        "sizeLabel": "18\" × 24\"",
+        "frameId": "obsidian",
+        "frameLabel": "Matte Black",
+        "matLabel": "Crisp White (2\")",
+        "unitPrice": 248,
+        "quantity": 1
+      }
+    ],
+    "subtotal": 248,
+    "discount": 0,
+    "shipping": 0,
+    "total": 248
+  },
+  {
+    "id": "FAA-85104",
+    "date": "2025-05-02",
+    "status": "In Transit",
+    "trackingStep": 3,
+    "isGuest": false,
+    "shippingAddress": {
+      "fullName": "Clara Kensington",
+      "street": "412 Mercer St, Apt 4B",
+      "city": "New York",
+      "state": "NY",
+      "zip": "10013",
+      "country": "United States"
+    },
+    "items": [
+      {
+        "id": "item-hist-2",
+        "artworkId": "art-3",
+        "title": "Golden Tide",
+        "artistName": "Sora Takahashi",
+        "image": "/artworks/golden-tide.jpg",
+        "productId": "acrylic-print",
+        "productName": "Acrylic Print",
+        "sizeLabel": "16\" × 20\"",
+        "frameId": "unframed",
+        "frameLabel": "French Cleat Back",
+        "matLabel": "Polished Edge",
+        "unitPrice": 210,
+        "quantity": 1
+      }
+    ],
+    "subtotal": 210,
+    "discount": 21,
+    "shipping": 0,
+    "total": 189
+  }
+]
